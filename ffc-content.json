@@ -1,0 +1,34 @@
+{
+  "domain": "seaquaculture.org",
+  "charityName": "S.E.A. - Sustainable Eco Aquaculture Inc.",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "SEAsite-web",
+  "technicalPocGitHubUsername": "SEAsite-web",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "henrybodden@hotmail.com",
+    "phone": "(858)228-7151",
+    "address": "Cameron, Wisconsin",
+    "ein": "43-2530143",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://app.candid.org/profile/16906478/sea---sustainable-eco-aquaculture-inc/?pkId=a9b2d76d-7a58-4191-954d-a980f632c3b7&isActive=true",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/16906478/sea---sustainable-eco-aquaculture-inc/?pkId=a9b2d76d-7a58-4191-954d-a980f632c3b7&isActive=true",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/profile.php?id=100067669372339",
+      "linkedin: https://www.linkedin.com/company/s-e-a-sustainable-eco-aquaculture/home/?viewAsMember=true"
+    ],
+    "mission": "Provide patented aquaculture infrastructure to indigenous coastal peoples in order to feed their communities and help the underprivileged.",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/donate-to-feed-the-world",
+    "volunteerUrl": "https://www.idealist.org/en/nonprofit/4518ccc51b914e29bec86e5b8b0874eb-sea-sustainable-eco-aquaculture-cameron"
+  },
+  "leadership": [
+    "Henry Bodden | Board President",
+    "Brian Torosian | Board Secretary",
+    "Jeff Rasmussen | Board Treasurer"
+  ],
+  "generatedUtc": "2026-12-30T12:59:25.6959651Z",
+  "pendingFields": [],
+  "pendingRendered": true
+}

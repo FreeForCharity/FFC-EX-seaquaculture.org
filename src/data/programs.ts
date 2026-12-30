@@ -10,7 +10,14 @@ export type Program = {
 
 // Empty in the template: the site build (701) and the refill run (708) write
 // the charity's programs from its application.
-export const programs: Program[] = []
+export const programs: Program[] = [
+  {
+    title:
+      'Honduras – Miskito 1: Build and install aquaculture structures for communities on the Miskito coast',
+    description:
+      'Build and install aquaculture structures for communities on the Miskito coast of Honduras.',
+  },
+]
 
 /** Programs with a title; the section and its nav link key off this list. */
 export const configuredPrograms: Program[] = programs.filter(

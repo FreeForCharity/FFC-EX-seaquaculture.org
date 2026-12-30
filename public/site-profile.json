@@ -1,11 +1,11 @@
 {
   "schemaVersion": "ffc.site-profile.v1",
   "siteId": "https://freeforcharity.github.io",
-  "siteName": "Free For Charity",
+  "siteName": "S.E.A. - Sustainable Eco Aquaculture Inc.",
   "canonicalUrl": "https://freeforcharity.github.io",
   "organization": {
-    "name": "Free For Charity",
-    "ein": "46-2471893",
+    "name": "S.E.A. - Sustainable Eco Aquaculture Inc.",
+    "ein": "43-2530143",
     "nonprofitStatus": "https://schema.org/Nonprofit501c3"
   },
   "supportedBy": {
@@ -18,7 +18,7 @@
     "branch": "main"
   },
   "contacts": {
-    "primaryEmail": "clarkemoyer@freeforcharity.org",
+    "primaryEmail": "henrybodden@hotmail.com",
     "vulnerabilityDisclosureUrl": "https://freeforcharity.github.io/vulnerability-disclosure-policy"
   },
   "profileEndpoints": {
